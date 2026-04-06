@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bryan Kyle De Guzman - Virtual Assistant & Customer Support Specialist. 5+ years of experience in customer support and business operations.">
+    <meta name="keywords" content="Virtual Assistant, Customer Support, Shopify, Business Operations, Remote Work">
+    <meta name="author" content="Bryan Kyle De Guzman">
+    <title>Bryan Kyle - Your Dependable VA Buddy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Navigation */
+        nav {
+            background: #ffffff;
+            border-bottom: 1px solid #e0e0e0;
+            padding: 16px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+        }
+
+        nav .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 16px;
+            font-weight: 600;
+            color: #333;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #666;
+            text-decoration: none;
+            font-size: 13px;
+            cursor: pointer;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: #333;
+        }
+
+        /* Hero */
+        .hero {
+            padding: 60px 0;
+            background: #ffffff;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            line-height: 1.2;
+        }
+
+        .hero .tagline {
+            font-size: 18px;
+            color: #0066cc;
+            margin-bottom: 20px;
+            font-weight: 500;
+        }
+
+        .hero-description {
+            font-size: 15px;
+            color: #555;
+            line-height: 1.7;
+            max-width: 700px;
+            margin-bottom: 24px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 12px 24px;
+            background: #0066cc;
+            color: #ffffff;
+            border: none;
+            border-radius: 4px;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .cta-button:hover {
+            background: #0052a3;
+        }
+
+        .cta-secondary {
+            background: transparent;
+            color: #0066cc;
+            border: 1px solid #0066cc;
+            margin-left: 12px;
+        }
+
+        .cta-secondary:hover {
+            background: #f0f6ff;
+        }
+
+        /* Sections */
+        section {
+            padding: 50px 0;
+            border-bottom: 1px solid #e0e0e0;
+            background: #ffffff;
+        }
+
+        section:last-child {
+            border-bottom: none;
+        }
+
+        h2 {
+            font-size: 28px;
+            font-weight: 600;
+            margin-bottom: 30px;
+            color: #333;
+        }
+
+        h3 {
+            font-size: 16px;
+            font-weight: 600;
+            color: #333;
+        }
+
+        /* Highlights Section */
+        .highlights-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 16px;
+            margin-bottom: 40px;
+        }
+
+        .highlight-box {
+            padding: 20px;
+            background: #f9f9f9;
+            border-left: 3px solid #0066cc;
+            border-radius: 4px;
+        }
+
+        .highlight-box h3 {
+            margin-bottom: 8px;
+        }
+
+        .highlight-box p {
+            font-size: 13px;
+            color: #666;
+            line-height: 1.5;
+        }
+
+        /* Services Grid */
+        .services-grid {
+            display: grid;
+            gap: 16px;
+        }
+
+        .service-card {
+            padding: 16px;
+            background: #f9f9f9;
+            border-left: 3px solid #0066cc;
+            border-radius: 4px;
+        }
+
+        .service-card h3 {
+            margin-bottom: 8px;
+            font-size: 15px;
+        }
+
+        .service-card p {
+            font-size: 13px;
+            color: #666;
+            line-height: 1.5;
+        }
+
+        /* Experience */
+        .experience-list {
+            display: grid;
+            gap: 32px;
+        }
+
+        .exp-item {
+            padding-bottom: 32px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .exp-item:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .exp-company {
+            font-size: 13px;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 6px;
+        }
+
+        .exp-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 12px;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .exp-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: #333;
+        }
+
+        .exp-date {
+            font-size: 13px;
+            color: #999;
+        }
+
+        .exp-bullets {
+            margin-top: 12px;
+            padding-left: 0;
+            display: grid;
+            gap: 8px;
+        }
+
+        .exp-bullets li {
+            font-size: 14px;
+            color: #555;
+            line-height: 1.6;
+            margin-left: 20px;
+            position: relative;
+        }
+
+        .exp-bullets li:before {
+            content: "▸";
+            position: absolute;
+            left: 0;
+            color: #0066cc;
+        }
+
+        /* Skills Grid */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 16px;
+        }
+
+        .skill-category {
+            padding: 16px;
+            background: #f9f9f9;
+            border-left: 3px solid #0066cc;
+            border-radius: 4px;
+        }
+
+        .skill-category h3 {
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 12px;
+        }
+
+        .skill-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .skill-badge {
+            background: #ffffff;
+            border: 1px solid #ddd;
+            padding: 5px 10px;
+            border-radius: 3px;
+            font-size: 12px;
+            color: #666;
+        }
+
+        /* Stats */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 16px;
+            margin-bottom: 30px;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 16px;
+            background: #f9f9f9;
+            border-left: 3px solid #0066cc;
+            border-radius: 4px;
+        }
+
+        .stat-number {
+            font-size: 32px;
+            font-weight: 600;
+            color: #0066cc;
+            margin-bottom: 6px;
+        }
+
+        .stat-label {
+            font-size: 12px;
+            color: #666;
+            line-height: 1.4;
+        }
+
+        /* Why Work Section */
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+        }
+
+        .benefit-box {
+            padding: 16px;
+            background: #f9f9f9;
+            border-left: 3px solid #0066cc;
+            border-radius: 4px;
+        }
+
+        .benefit-box h3 {
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        .benefit-box p {
+            font-size: 13px;
+            color: #666;
+            line-height: 1.5;
+        }
+
+        /* Remote Setup */
+        .remote-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 16px;
+        }
+
+        .remote-item {
+            padding: 16px;
+            background: #f9f9f9;
+            border-left: 3px solid #0066cc;
+            border-radius: 4px;
+        }
+
+        .remote-label {
+            font-size: 11px;
+            color: #999;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 6px;
+            font-weight: 600;
+        }
+
+        .remote-value {
+            font-size: 13px;
+            color: #333;
+            font-weight: 500;
+            line-height: 1.5;
+        }
+
+        /* Footer */
+        footer {
+            background: #f9f9f9;
+            padding: 40px 0;
+            border-top: 1px solid #e0e0e0;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 24px;
+        }
+
+        .contact-item {
+            font-size: 14px;
+        }
+
+        .contact-item strong {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: 600;
+        }
+
+        .contact-item a {
+            color: #0066cc;
+            text-decoration: none;
+        }
+
+        .contact-item a:hover {
+            text-decoration: underline;
+        }
+
+        .footer-social {
+            margin-bottom: 24px;
+            padding-bottom: 24px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .footer-social a {
+            color: #0066cc;
+            text-decoration: none;
+            margin-right: 16px;
+            font-size: 13px;
+        }
+
+        .footer-social a:hover {
+            text-decoration: underline;
+        }
+
+        .footer-bottom {
+            font-size: 12px;
+            color: #999;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .nav-links {
+                gap: 12px;
+                font-size: 12px;
+            }
+
+            .exp-header {
+                flex-direction: column;
+            }
+
+            .cta-secondary {
+                margin-left: 0;
+                margin-top: 8px;
+                display: block;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <div class="logo">Bryan Kyle</div>
+            <ul class="nav-links">
+                <li><a onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">About</a></li>
+                <li><a onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})">Services</a></li>
+                <li><a onclick="document.getElementById('experience').scrollIntoView({behavior:'smooth'})">Experience</a></li>
+                <li><a onclick="document.getElementById('skills').scrollIntoView({behavior:'smooth'})">Skills</a></li>
+                <li><a href="mailto:deguzmanbryankyle2000@gmail.com">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Your Dependable VA Buddy</h1>
+            <p class="tagline">Helping You Work Less & Achieve More</p>
+            <p class="hero-description">
+                With 5+ years of experience in customer support and small business management, I specialize in enhancing customer satisfaction, streamlining operations, and helping businesses grow. Let me make your daily tasks easier, smoother, and more manageable.
+            </p>
+            <a href="mailto:deguzmanbryankyle2000@gmail.com" class="cta-button">Get in Touch</a>
+            <a onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})" class="cta-button cta-secondary" style="cursor: pointer;">Learn More</a>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p style="font-size: 15px; color: #555; line-height: 1.8; max-width: 700px; margin-bottom: 30px;">
+                I'm a reliable and highly adaptable Virtual Assistant with a strong background in customer support, small business operations, and modern digital tools. I bring professionalism, consistency, and a strong sense of responsibility to every task. My goal is to help businesses run more smoothly, stay organized, and deliver better results through dependable support and clear communication.
+            </p>
+
+            <h3 style="margin-bottom: 20px; margin-top: 30px;">Why Work With Me?</h3>
+            <div class="benefits-grid">
+                <div class="benefit-box">
+                    <h3>Personalized Support</h3>
+                    <p>I take time to understand your business, goals, and workflow to provide support that fits your unique needs.</p>
+                </div>
+                <div class="benefit-box">
+                    <h3>Practical Experience</h3>
+                    <p>5+ years handling customer support, operations, and small business management with proven results.</p>
+                </div>
+                <div class="benefit-box">
+                    <h3>Reliable & Easy</h3>
+                    <p>I stay organized, communicate clearly, and ensure work is done properly, on time, with attention to detail.</p>
+                </div>
+                <div class="benefit-box">
+                    <h3>Proactive Problem Solving</h3>
+                    <p>I don't just follow instructions—I identify ways to improve workflows and drive better results.</p>
+                </div>
+                <div class="benefit-box">
+                    <h3>Global Ready</h3>
+                    <p>Available across US, UK, and AU time zones with 500 Mbps fiber internet and backup systems.</p>
+                </div>
+                <div class="benefit-box">
+                    <h3>Continuous Learning</h3>
+                    <p>Recently certified in Google Workspace, HubSpot, and Notion—staying ahead of trends.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="container">
+            <h2>Services Offered</h2>
+            <p style="font-size: 15px; color: #555; margin-bottom: 30px; max-width: 700px;">
+                I provide reliable virtual support tailored to your business needs, helping you save time and work more efficiently.
+            </p>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Customer Support</h3>
+                    <p>Professional handling of inquiries, orders, refunds, and support tickets. Experienced with high-volume environments (100+ daily inquiries).</p>
+                </div>
+                <div class="service-card">
+                    <h3>Shopify Management</h3>
+                    <p>Complete Shopify support including order tracking, inventory monitoring, customer communication, and technical troubleshooting.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Email Triage & Management</h3>
+                    <p>Efficient email organization, response prioritization, and management using Gmail and Google Workspace.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Data Entry & Organization</h3>
+                    <p>Accurate data entry, spreadsheet management, and document organization using Google Sheets and Microsoft 365.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Business Operations</h3>
+                    <p>Day-to-day operational support including task coordination, inventory management, and workflow optimization.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Social Media & Content</h3>
+                    <p>Beginner-level content creation, scheduling, and community management using Canva and CapCut.</p>
+                </div>
+            </div>
+
+            <h3 style="margin-top: 40px; margin-bottom: 20px;">Impact & Results</h3>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">100+</div>
+                    <div class="stat-label">Inquiries handled daily</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">30%</div>
+                    <div class="stat-label">Satisfaction improvement</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">5+</div>
+                    <div class="stat-label">Years experience</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">3</div>
+                    <div class="stat-label">Certifications</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience">
+        <div class="container">
+            <h2>Professional Experience</h2>
+            <div class="experience-list">
+                <div class="exp-item">
+                    <div class="exp-company">Currently Running</div>
+                    <div class="exp-header">
+                        <div class="exp-title">Small Business Manager</div>
+                        <div class="exp-date">October 2023 – Present</div>
+                    </div>
+                    <p style="font-size: 14px; color: #666; font-weight: 500; margin-bottom: 12px;">Wrap N' Roll Shawarma</p>
+                    <ul class="exp-bullets">
+                        <li>Managed day-to-day operations of the shawarma business, including customer service, inventory management, and team coordination</li>
+                        <li>Increased business efficiency by overseeing operational tasks, leading to a smoother daily workflow</li>
+                        <li>Implemented customer-focused strategies that enhanced customer retention and business growth</li>
+                    </ul>
+                </div>
+
+                <div class="exp-item">
+                    <div class="exp-company">Recent Experience</div>
+                    <div class="exp-header">
+                        <div class="exp-title">Customer Support Representative</div>
+                        <div class="exp-date">December 2024 – March 2026</div>
+                    </div>
+                    <p style="font-size: 14px; color: #666; font-weight: 500; margin-bottom: 12px;">UK-Based E-Commerce Brand</p>
+                    <ul class="exp-bullets">
+                        <li>Resolved customer issues related to orders, refunds, and support inquiries, enhancing customer satisfaction and ensuring timely responses</li>
+                        <li>Handled 100+ customer inquiries daily, contributing to a 30% improvement in overall customer satisfaction</li>
+                        <li>Maintained a professional and calm demeanor while assisting customers in a high-pressure, fast-paced environment</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <h2>Skills & Tools</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Productivity & Admin</h3>
+                    <div class="skill-list">
+                        <span class="skill-badge">Google Workspace</span>
+                        <span class="skill-badge">Microsoft 365</span>
+                        <span class="skill-badge">Data Entry</span>
+                        <span class="skill-badge">Email Triage</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>E-Commerce & Support</h3>
+                    <div class="skill-list">
+                        <span class="skill-badge">Shopify</span>
+                        <span class="skill-badge">Customer Support</span>
+                        <span class="skill-badge">Order Management</span>
+                        <span class="skill-badge">Technical Support</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Communication & CRM</h3>
+                    <div class="skill-list">
+                        <span class="skill-badge">HubSpot CRM</span>
+                        <span class="skill-badge">Email Management</span>
+                        <span class="skill-badge">Chat Support</span>
+                        <span class="skill-badge">WhatsApp</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Design & Content</h3>
+                    <div class="skill-list">
+                        <span class="skill-badge">Canva</span>
+                        <span class="skill-badge">CapCut</span>
+                        <span class="skill-badge">Social Media</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>AI & Automation</h3>
+                    <div class="skill-list">
+                        <span class="skill-badge">ChatGPT</span>
+                        <span class="skill-badge">Gemini</span>
+                        <span class="skill-badge">Claude</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Project Management</h3>
+                    <div class="skill-list">
+                        <span class="skill-badge">Trello</span>
+                        <span class="skill-badge">Time Management</span>
+                        <span class="skill-badge">Task Organization</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="highlights-grid" style="margin-top: 40px;">
+                <div class="highlight-box">
+                    <h3>Education</h3>
+                    <p>Bachelor of Science in Information Technology, Nueva Ecija University of Science and Technology</p>
+                </div>
+                <div class="highlight-box">
+                    <h3>Certifications</h3>
+                    <p>Google Workspace Administrator, HubSpot Inbound Marketing, Notion Essentials (2026)</p>
+                </div>
+                <div class="highlight-box">
+                    <h3>Languages</h3>
+                    <p>English (Upper Intermediate), Filipino (Native/Fluent)</p>
+                </div>
+                <div class="highlight-box">
+                    <h3>Remote Setup</h3>
+                    <p>500 Mbps fiber, backup systems, dual monitors, noise-cancelling headset, HD webcam</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2>Remote Work Setup</h2>
+            <p style="font-size: 15px; color: #555; margin-bottom: 30px; max-width: 700px;">
+                Fully equipped and ready to deliver professional service across all time zones with reliable infrastructure.
+            </p>
+            <div class="remote-grid">
+                <div class="remote-item">
+                    <div class="remote-label">Internet</div>
+                    <div class="remote-value">Converge Fiber 500 Mbps</div>
+                    <div class="remote-label" style="margin-top: 10px;">Backup</div>
+                    <div class="remote-value">Smart WiFi 100 Mbps + 5G mobile hotspot</div>
+                </div>
+                <div class="remote-item">
+                    <div class="remote-label">Power Backup</div>
+                    <div class="remote-value">Solar Generator Access</div>
+                </div>
+                <div class="remote-item">
+                    <div class="remote-label">Equipment</div>
+                    <div class="remote-value">Acer Nitro 5 / Lenovo Ideapad Laptops</div>
+                    <div class="remote-label" style="margin-top: 10px;">Peripherals</div>
+                    <div class="remote-value">Dual monitors, noise-cancelling headset, HD webcam</div>
+                </div>
+                <div class="remote-item">
+                    <div class="remote-label">Workspace</div>
+                    <div class="remote-value">Dedicated home office with quiet environment</div>
+                </div>
+                <div class="remote-item">
+                    <div class="remote-label">Availability</div>
+                    <div class="remote-value">Full-time</div>
+                    <div class="remote-label" style="margin-top: 10px;">Time Zones</div>
+                    <div class="remote-value">US (EST/PST), UK (GMT), AU (AEST)</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <h2 style="margin-bottom: 24px;">Ready to Work Together?</h2>
+            <p style="font-size: 15px; color: #555; margin-bottom: 30px; max-width: 700px;">
+                Let's discuss how I can help streamline your operations and enhance your customer experience.
+            </p>
+
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <strong>Email</strong>
+                    <a href="mailto:deguzmanbryankyle2000@gmail.com">deguzmanbryankyle2000@gmail.com</a>
+                </div>
+                <div class="contact-item">
+                    <strong>Phone</strong>
+                    <a href="tel:+639192832304">+63 919 283 2304</a>
+                </div>
+                <div class="contact-item">
+                    <strong>Location</strong>
+                    <p style="color: #666;">Gapan City, Philippines</p>
+                </div>
+            </div>
+
+            <div class="footer-social">
+                <strong style="display: block; margin-bottom: 12px;">Connect With Me</strong>
+                <a href="https://tinyurl.com/BryanKyle" target="_blank">LinkedIn</a>
+                <a href="https://www.instagram.com/vmkuz/" target="_blank">Instagram</a>
+                <a href="https://www.facebook.com/7kyleee" target="_blank">Facebook</a>
+                <a href="https://www.threads.com/@vmkuz" target="_blank">Threads</a>
+                <a href="https://www.tiktok.com/@kyle.wnr" target="_blank">TikTok</a>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Bryan Kyle De Guzman. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
